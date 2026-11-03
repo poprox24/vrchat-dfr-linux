@@ -1,3 +1,5 @@
+! There is a fork that got released, so you can use this tool even if you don't use WiVRn, it gets the eye gaze data directly from OpenXR, check it out if that's the case for you: https://github.com/ReinaS-64892/vrchat-dfr-linux
+
 # WiVRn + DXVK Gaze-Driven VRS
 
 Experimental gaze-driven variable rate shading for VRChat over WiVRn(also works for any DXVK application).
